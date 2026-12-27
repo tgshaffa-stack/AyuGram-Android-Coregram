@@ -66,9 +66,6 @@ jobs:
           key: ccache
           restore-keys: ccache
 
-      - name: Setup Android SDK Tools
-        uses: android-actions/setup-android@v3
-
       - name: Prepare Environment
         run: |
           echo "Removing large packages"
