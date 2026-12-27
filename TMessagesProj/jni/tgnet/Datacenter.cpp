@@ -1491,14 +1491,15 @@ TL_help_configSimple *Datacenter::decodeSimpleConfig(NativeByteBuffer *buffer) {
         return result;
     }
 
+    // Coregram private server RSA key (used to verify help.configSimple)
     static std::string public_key =
             "-----BEGIN RSA PUBLIC KEY-----\n"
-                    "MIIBCgKCAQEAyr+18Rex2ohtVy8sroGPBwXD3DOoKCSpjDqYoXgCqB7ioln4eDCF\n"
-                    "fOBUlfXUEvM/fnKCpF46VkAftlb4VuPDeQSS/ZxZYEGqHaywlroVnXHIjgqoxiAd\n"
-                    "192xRGreuXIaUKmkwlM9JID9WS2jUsTpzQ91L8MEPLJ/4zrBwZua8W5fECwCCh2c\n"
-                    "9G5IzzBm+otMS/YKwmR1olzRCyEkyAEjXWqBI9Ftv5eG8m0VkBzOG655WIYdyV0H\n"
-                    "fDK/NWcvGqa0w/nriMD6mDjKOryamw0OP9QuYgMN0C9xMW9y8SmP4h92OAWodTYg\n"
-                    "Y1hZCxdv6cs5UnW9+PWvS+WIbkh+GaWYxwIDAQAB\n"
+                    "MIIBCgKCAQEA7826PbbxISxkrreXAGYvhUqCkJnCBgSSiIlB12eQJ1xvvUbNmtZq\n"
+                    "lGiOvyR8UwzVwiRuHow6wPm4DX2n6+z4/2vD0s7LWUqHzDuo8Pa9ycz/nJyL3rRe\n"
+                    "Sj3WGXCysx5PqdJ68mbqKGKthfYToUnutcnjN2yrvz80yNgYA1PdN0bICyYg0ZjG\n"
+                    "xC/i1ecM+lFWBFiUXJP3ZY3Di6WDdxp8EgsDMudi5ZK85PEN1Cy+fEwtMK/ous6K\n"
+                    "VHwZ+BvSB7GXy+6ErTat/3msNLqQRIWxJaiRHKE+msmfsIcT7+6YVPr3Npqjsx0O\n"
+                    "jbEo8ipn0ATJHapZ+QhRRldOG82J8bpGUwIDAQAB\n"
                     "-----END RSA PUBLIC KEY-----";
 
     BIO *keyBio = BIO_new(BIO_s_mem());

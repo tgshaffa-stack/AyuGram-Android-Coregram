@@ -94,7 +94,7 @@ public class ConnectionsManager extends BaseController {
 
     private static long lastDnsRequestTime;
 
-    public final static int DEFAULT_DATACENTER_ID = Integer.MAX_VALUE;
+    public final static int DEFAULT_DATACENTER_ID = 2; // Coregram private server DC
 
     private long lastPauseTime = System.currentTimeMillis();
     private boolean appPaused = true;
