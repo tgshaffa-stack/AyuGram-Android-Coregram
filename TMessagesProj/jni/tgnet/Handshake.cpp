@@ -360,7 +360,8 @@ void Handshake::processHandshakeResponse(TLObject *message, int64_t messageId) {
                                                   "VHwZ+BvSB7GXy+6ErTat/3msNLqQRIWxJaiRHKE+msmfsIcT7+6YVPr3Npqjsx0O\n"
                                                   "jbEo8ipn0ATJHapZ+QhRRldOG82J8bpGUwIDAQAB\n"
                                                   "-----END RSA PUBLIC KEY-----");
-                    serverPublicKeysFingerprints.push_back((int64_t)0x92dfa96a6c43e57bULL);
+                    // Fingerprint as little-endian int64 (sha1 bytes 12..19 = 92dfa96a6c43e57b)
+                    serverPublicKeysFingerprints.push_back((int64_t)0x7be5436c6aa9df92ULL);
                 }
 
                 size_t count2 = serverPublicKeysFingerprints.size();
