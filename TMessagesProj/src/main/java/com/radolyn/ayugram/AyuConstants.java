@@ -53,5 +53,5 @@ public class AyuConstants {
     public static String APP_NAME = "AyuGram";
 
     public static String BUILD_STORE_PACKAGE = "com.android.vending";
-    public static String BUILD_ORIGINAL_PACKAGE = "org.telegram.messenger";
+    public static String BUILD_ORIGINAL_PACKAGE = "com.exteragram.gramsrv";
 }
