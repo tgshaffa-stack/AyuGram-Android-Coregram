@@ -89,9 +89,7 @@ TL_api_request::~TL_api_request() {
 }
 
 bool TL_api_request::isNeedLayer() {
-    // Coregram private server does not support the initConnection layer;
-    // do not wrap RPC requests in initConnection.
-    return false;
+    return true;
 }
 
 TLObject *TL_api_request::deserializeResponse(NativeByteBuffer *stream, uint32_t bytes, int32_t instanceNum, bool &error) {
