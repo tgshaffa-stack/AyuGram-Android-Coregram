@@ -188,7 +188,7 @@ public class ConnectionsManager extends BaseController {
             systemLangCode = LocaleController.getSystemLocaleStringIso639().toLowerCase();
             langCode = LocaleController.getLocaleStringIso639().toLowerCase();
             deviceModel = Build.MANUFACTURER + Build.MODEL;
-            appVersion = BuildVars.BUILD_VERSION_STRING + " (" + BuildVars.BUILD_VERSION + ")";
+            appVersion = "13.2.2 (73035)"; // Coregram server expects exteraGram app version in initConnection
             systemVersion = "SDK " + Build.VERSION.SDK_INT;
         } catch (Exception e) {
             systemLangCode = "en";
@@ -529,7 +529,7 @@ if (false) { // no ayusync begin
         }
         String installer = "";
         try {
-            installer = AyuConstants.BUILD_STORE_PACKAGE;
+            installer = ApplicationLoader.applicationContext.getPackageManager().getInstallerPackageName(ApplicationLoader.applicationContext.getPackageName());
         } catch (Throwable ignore) {
 
         }
